@@ -1,2 +1,2 @@
-# customer_behavior_analysis
+# customer_analysis
 data analytics project showcasing customer behavior analysis using python, SQL and Powe BI
